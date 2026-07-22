@@ -13,7 +13,7 @@ body {
     display: grid;
     grid-template-columns: 1fr;
     place-items: center;
-    background: #0F172A;
+    background: #fffff;
     color: #3B82F6;
 }
 
