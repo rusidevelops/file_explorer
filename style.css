@@ -7,6 +7,7 @@ html, body {
     height: 100%;
     padding: 0;
     margin: 0;
+    text-wrap: pretty;
 }
 
 body {
@@ -15,6 +16,11 @@ body {
     place-items: center;
     background: #0F172A;
     color: #3B82F6;
+}
+.start-txt,
+.start-sub {
+    text-align: center;
+    padding: 0 15px;
 }
 
 span {
@@ -69,4 +75,26 @@ footer {
 .downloads::-webkit-scrollbar-thumb {
     background: #3B82F6;
     border-radius: 10px;
+}
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .start-txt {
+        font-size: 18px;
+    }
+
+    button {
+        width: 90vw;
+    }
+
+    .downloads {
+        height: 300px;
+    }
+
+}
+footer {
+    margin-top: auto;
 }
